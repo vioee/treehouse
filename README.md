@@ -1,18 +1,18 @@
-# MoonTracker
+# portfolio
 
 Moon tracker SD&amp;D Project
 
-[![Build Status](https://travis-ci.org/Thenerdstation/MoonTracker.svg?branch=master)](https://travis-ci.org/Thenerdstation/MoonTracker)
+[![Build Status](https://travis-ci.org/Thenerdstation/portfolio.svg?branch=master)](https://travis-ci.org/Thenerdstation/portfolio)
 
-[![Test Coverage](https://api.codeclimate.com/v1/badges/1ed309ba3e7b7d6c7329/test_coverage)](https://codeclimate.com/github/Thenerdstation/MoonTracker/test_coverage)
+[![Test Coverage](https://api.codeclimate.com/v1/badges/1ed309ba3e7b7d6c7329/test_coverage)](https://codeclimate.com/github/Thenerdstation/portfolio/test_coverage)
 
 ## Building
 
 To get the source, you can either git clone or just download the zip file and extract it somewhere.
 
 ```bash
-git clone https://github.com/Thenerdstation/MoonTracker.git
-cd MoonTracker
+git clone https://github.com/Thenerdstation/portfolio.git
+cd portfolio
 ```
 
 ### Installing Dependencies
@@ -29,17 +29,17 @@ sudo apt install libsqlite3-dev
 
 It's recommended you build the application from a virtual environment, to ensure the Python packages used for the project are isolated from the rest of the system, to avoid version conflicts. You can skip this step if you're fine with overwriting the versions of any packages you already have that the application uses.
 
-To prevent the virtual environment from interfering with the project, it's recommended you store the virtual environment somewhere outside of the project root directory, such as ~/envs/MoonTracker-env
+To prevent the virtual environment from interfering with the project, it's recommended you store the virtual environment somewhere outside of the project root directory, such as ~/envs/portfolio-env
 
 ```bash 
 sudo apt install python3-venv
-python3 -m venv ~/envs/MoonTracker-env
+python3 -m venv ~/envs/portfolio-env
 ```
 
 Then, whenever you want to work on the project, source to wherever you're virtual environment is.
 
 ```bash
-source ~/envs/MoonTracker-env/bin/activate
+source ~/envs/portfolio-env/bin/activate
 ```
 
 ### Installing Python Packages
@@ -52,7 +52,7 @@ pip install -r requirements.txt
 
 ### Adding api_keys.py to the Project
 
-The application requires API keys for Twilio and Recaptcha. Create an api_keys.py file under the moontracker folder, and add the API keys formatted as follows.
+The application requires API keys for Twilio and Recaptcha. Create an api_keys.py file under the portfolio folder, and add the API keys formatted as follows.
 
 ```text
 twilio_sid = <twilio_sid>
